@@ -1,5 +1,5 @@
-FROM hetsh/alpine:20260805-12
-ARG LAST_UPGRADE="2026-11-15T06:27:03+01:00"
+FROM hetsh/alpine:20260805-13
+ARG LAST_UPGRADE="2026-11-22T08:31:25+01:00"
 RUN apk upgrade --no-cache && \
 	apk add --no-cache \
 		gitea=28.3.0-r1 \
