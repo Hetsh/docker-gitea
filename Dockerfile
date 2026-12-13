@@ -1,9 +1,9 @@
-FROM hetsh/alpine:20260805-14
-ARG LAST_UPGRADE="2026-11-29T09:21:37+01:00"
+FROM hetsh/alpine:20261128-1
+ARG LAST_UPGRADE="2026-12-13T15:11:06+01:00"
 RUN apk upgrade --no-cache && \
 	apk add --no-cache \
 		gitea=28.3.0-r1 \
-		openssh=10.6_p2-r0
+		openssh=10.6_p2-r1
 
 # App user
 ARG APP_UID=1360
